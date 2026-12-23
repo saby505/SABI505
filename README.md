@@ -48,17 +48,6 @@ https://sharemods.com/0pmbms0o8dg3/zmvGLDtoxic_qassim_v1.zip.html
 
 https://modsfire.com/byr4D8anJNTNwhY
 
-----------------------------------------------------------------------
-
-هلي ١٦-٢٥
-
-https://modsfire.com/26wRUXy339tsFiD
-
-----------------------------------------------------------------------
-
-كورلا ٢٠٠٧
-
-https://modsfire.com/LBcaELv61lj8Q52
 
 ----------------------------------------------------------------------
 
@@ -66,11 +55,6 @@ https://modsfire.com/LBcaELv61lj8Q52
 
 https://modsfire.com/yqemjHpCln49km2
 
-----------------------------------------------------------------------
-
-هلي ٨-١٢
-
-https://modsfire.com/C9Vso8gJNOgI35r
 
 ----------------------------------------------------------------------
 
@@ -80,14 +64,3 @@ https://modsfire.com/FpTKVannq01CpnF
 
 ----------------------------------------------------------------------
 
-سيرا ١٧
-
-https://modsfire.com/z8I5x3WzqbfnIbG
-
-----------------------------------------------------------------------
-
-هلي ٢٠٠٢-٢٠٠٧
-
-https://www.mediafire.com/file/6ssifwhq0qbvy17/YBANIH-ABOTRK-BULLET.rar/file?action=check
-
-----------------------------------------------------------------------
