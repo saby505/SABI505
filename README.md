@@ -82,9 +82,9 @@ https://modsfire.com/x0pFzyU8nlU5vk9
 
 ----------------------------------------------------------------------
 
-كي فايف 
+كامري ٢٠٠٣-٢٠٠٤
 
-https://modsfire.com/7381g72X3uvoXdT
+https://modsfire.com/Agy84NWh6kWf9kS
 
 ----------------------------------------------------------------------
 
@@ -99,3 +99,16 @@ https://modsfire.com/jG2d2M6CYbDTs3G
 https://www.mediafire.com/file/a1txk12qwbcoa2k/arrizo5_by_ANAS.zip/file
 
 ----------------------------------------------------------------------
+
+ايدو
+
+https://modsfire.com/m70DMM1vN21bN6T
+
+----------------------------------------------------------------------
+
+لكزز ٢٥
+
+https://sharemods.com/h252cpaxratu/2023_Lexus_LX500_V2.zip.html
+
+----------------------------------------------------------------------
+
