@@ -105,3 +105,9 @@ https://www.mediafire.com/file/sovmzr2h2xnqp7q/LFR_Team_Chevrolet_Cruze_2026.rar
 https://modsfire.com/download/aDsr5s4y1KfbbsD/4729e
 
 ----------------------------------------------------------------------
+
+كي فور
+
+https://www.mediafire.com/file/j9qc27qomhlyg1j/LFR_Team_Kia_K4.7z/file
+
+----------------------------------------------------------------------
