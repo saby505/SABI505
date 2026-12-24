@@ -82,26 +82,8 @@ https://modsfire.com/x0pFzyU8nlU5vk9
 
 ----------------------------------------------------------------------
 
-هايلوكس ٨
+فتك 
 
-https://modsfire.com/yG8Wm9F8F8w81sV
-
-----------------------------------------------------------------------
-
-ددسن ١٦
-
-https://modsfire.com/1JtfY2ok22pTSre
-
-----------------------------------------------------------------------
-
-كروز ٢٦
-
-https://www.mediafire.com/file/sovmzr2h2xnqp7q/LFR_Team_Chevrolet_Cruze_2026.rar/file
-
-----------------------------------------------------------------------
-
-كي فور
-
-https://www.mediafire.com/file/j9qc27qomhlyg1j/LFR_Team_Kia_K4.7z/file
+https://modsfire.com/UG682720Zl221hv
 
 ----------------------------------------------------------------------
